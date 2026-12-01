@@ -59,7 +59,7 @@ api 文档在 `BlogPlusPlus-Next/docs/api`。
 
 你禁止修改除了 `./agent-maintained/docs-check.md` 以外的任何文件。
 
-### 6. 代码检查
+### 5. 代码检查
 
 你需要对后端代码进行检查，必要的时候可以进行压力测试。
 
